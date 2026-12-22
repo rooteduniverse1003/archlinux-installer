@@ -25,40 +25,40 @@ jobs:
           # Generic
           - generic
           # Asahi (Apple Silicon)
-          - asahi
+          # asahi
           ## Raspberry Pi UEFI ##
           #- raspberrypi
           ## RK3588-EDK2 ##
           # Radxa
-          - radxa-rock-5a
-          - radxa-rock-5b
-          - radxa-rock-5bplus
-          - radxa-rock-5c
-          - radxa-rock-5-itx
-          - radxa-cm5
+          # radxa-rock-5a
+          # radxa-rock-5b
+          # radxa-rock-5bplus
+          # radxa-rock-5c
+          # radxa-rock-5-itx
+          # radxa-cm5
           # Orange Pi
-          - orangepi-5 #rockchip-rk3588s-orangepi-5
-          - orangepi-5plus
+          # orangepi-5 #rockchip-rk3588s-orangepi-5
+          # orangepi-5plus
           # Khadas
-          - khadas-edge2
+          # khadas-edge2
           # Nano Pi
-          - nanopc-t6
-          - nanopi-r6c
-          - nanopi-r6s
+          # nanopc-t6
+          # nanopi-r6c
+          # nanopi-r6s
           #- nanopi-m6
-          - nanopc-cm3588-nas
+          # nanopc-cm3588-nas
           # Firefly
-          - firefly-roc-rk3588s-pc
-          - firefly-itx-3588j
-          - firefly-aio-3588q
+          # firefly-roc-rk3588s-pc
+          # firefly-itx-3588j
+          # firefly-aio-3588q
           # Other Rockchip
-          - indiedroid-nova #9tripod-rk3588s
-          - mixtile-blade3 #rockchip-rk3588-blade3-v101-linux
-          - stationpc-station-m3
-          - mekotronics-r58x
-          - mekotronics-r58-mini
-          - hinlink-h88k
-          - fydetab-duo
+          # indiedroid-nova #9tripod-rk3588s
+          # mixtile-blade3 #rockchip-rk3588-blade3-v101-linux
+          # stationpc-station-m3
+          # mekotronics-r58x
+          # mekotronics-r58-mini
+          # hinlink-h88k
+          # fydetab-duo
           #- buzztv-powerstation-6
           # Add more models as needed
 
@@ -131,6 +131,6 @@ jobs:
         uses: ncipollo/release-action@v1
         with:
             artifacts: "*-archlinux-*.*.xz"
-            makeLatest: false
+            makeLatest: true
             allowUpdates: true
             omitBody: true
